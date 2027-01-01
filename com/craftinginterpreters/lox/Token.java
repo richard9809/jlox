@@ -14,6 +14,6 @@ class Token {
     }
 
     public String toString() {
-        return type + " " + lexeme + " " + line;
+        return type + " " + lexeme + " " + literal;
     }
 }
